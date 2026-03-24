@@ -1,0 +1,54 @@
+body{
+    display: flex;
+    width: 100%;
+}
+
+h1 {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    font-size: 70px;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    
+}
+
+
+
+
+.btn-show:hover {
+    background-color: #0056b3;
+}
+
+.btn-show{
+    background: linear-gradient(120deg, #ff2634, #ffcc25, #ff2626);
+  background-size: 400%; 
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  animation: brilha-gradiente 5s ease-in-out infinite;
+}
+
+@keyframes brilha-gradiente {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+
+}
+
+.hero{
+    display: flex;
+    width: 100% ;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 200px;
+    align-self: center;
+}
+
+
+
